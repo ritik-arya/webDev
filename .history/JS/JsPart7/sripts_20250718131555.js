@@ -1,0 +1,24 @@
+// let n=prompt("Enter the value for squere: ");
+//  const squere= (n)=> n*n;
+//  console.log(squere (n));
+
+
+// const id =setInterval( ()=> {
+//     console.log(" Hello Would!");
+// },2000)
+
+
+// setTimeout( ()=>{
+//     clearInterval(id);
+// },10000);
+
+
+
+//Assignment
+  const aryaAvrage=(arr)=>{
+    let total=0;
+    for( let num of arr){
+        total+=num;
+    }
+    return total/aee
+  }

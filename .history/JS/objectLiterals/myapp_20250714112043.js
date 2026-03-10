@@ -1,0 +1,3 @@
+let mypost={
+          username
+};

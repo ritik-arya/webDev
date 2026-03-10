@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>position set</title>
+    <style>
+        div {
+            height: 50px;
+            width: 50px;
+            background-color: green;
+            border: 1px solid black;
+            margin: 20px;
+            display: inline-block;
+
+        }
+
+        #static {
+            position: static;
+            top: 200px;
+            left: 100px;
+            background-color: yellow;
+        }
+
+        #reletive {
+            position: relative;
+            bottom: 200px;
+            left: 100px;
+            top: 200px;
+            background-color: yellow;
+        }
+        #Absolute{
+            position: absolute;
+            top: 200px;
+            left: 100px;
+            background-color: yellow;
+            font-size: 10px;
+        }
+        #fixed{
+            position: fixed;
+            top: 200px;
+            left: 100px;
+            background-color: yellow;
+        }
+    </style>
+
+</head>
+
+<body>
+    <section>
+        <h1>Static Demo</h1>
+        <div></div>
+        <div id="static"> Static</div>
+    </section>
+    <section>
+        <h1>Reletive Demo</h1>
+        <div></div>
+        <div id="reletive">Relative</div>
+    </section>
+    <section>
+        <h1>Absolute Demo</h1>
+        <div></div>
+        <div id="Absolute">Absolute</div>
+    </section>
+    <section>
+        <h1>fixed Demo</h1>
+        <div></div>
+        <div id="fixed">Fixed</div>
+    </section>
+
+</body>
+
+</html>

@@ -1,0 +1,39 @@
+#loader{
+    height: 500px;
+    width: 500px;
+    border: 50px solid whitesmoke;
+    border-top:50px solid goldenrod ;
+    margin:10px auto;
+    border-radius: 50%;
+    animation: spin 0.5s ease-out 2s infinite  ;
+    animation: name duration timing-function delay iteration-count direction fill-mode;
+}
+@keyframes spin{
+    0%{
+        transform: rotate(0deg);
+        border-top:50px solid goldenrod ;
+    }
+   
+   25%{
+    border-right:50px solid goldenrod ;
+   }
+   50%{
+       border-bottom:50px solid goldenrod ;
+   } 
+   75%{
+    border-left:50px solid goldenrod ;
+   }
+   100%{
+        transform: rotate(360deg) ;
+    }
+}
+/* #div{
+    height: 50px;
+    width: 500px;
+    background-color: green;
+    
+} */
+h1{
+    font-size:100px;
+    text-align: center;
+}

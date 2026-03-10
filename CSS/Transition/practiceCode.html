@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transition in CSS</title>
+    <style>
+        div{
+            height: 30px;
+            width: 70px;
+            border: 2px solid black;
+            margin: 5px auto;
+            background-color: yellowgreen;
+        }
+        #div1{
+            /* transform: rotate(-60deg); */
+        }
+        #div2{
+            transform: scale(2,4);
+        }
+        #div3{
+            /* transform: translate(30px,60px); */
+        }
+        #div4{
+            transform: skew(30deg);
+        }
+        #div5{
+            transform: scale(0.5) rotate(45deg) translate(50px,50px) scale(2);
+        }
+    </style>
+</head>
+<body>
+    <section>
+        <div id="div1">1</div>
+        <div id="div2">2</div>
+        <div id="div3">3</div>
+        <div id="div4">4</div>
+        <div id="div5">5</div>
+    </section>
+</body>
+</html>

@@ -1,0 +1,11 @@
+CREATE TABLE user(
+    id VARCHAR(50) PRIMARY KEY,
+    username VARCHAR(25) UNIQUE,
+    email VARCHAR(25) UNIQUE NOT NULL,
+    password VARCHAR(25) NOT NULL
+);
+
+-- USE arya_app;
+
+-- ALTER TABLE user
+-- MODIFY email VARCHAR(50) UNIQUE NOT NULL;

@@ -1,0 +1,1 @@
+let max=prompt(" Enter the ma")

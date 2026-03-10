@@ -1,0 +1,11 @@
+.box{
+    height: 300px;
+    width: 500px;
+    background-color: purple;
+}
+ul{
+    background-color: green;
+}
+li{
+    background-color: pink;
+}

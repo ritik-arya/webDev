@@ -1,0 +1,22 @@
+// Ovject litrals.....
+const mypost={
+          username:"@ritik__8684",
+          post:47,
+          comments:20,
+          repost:56,
+          views:1000,
+          tags:["@ritik","@collage","@azamgarh"]
+};
+
+
+// get value
+
+console.log(mypost.post)
+mypost.repost=70;
+// console.log(mypost);
+mypost.gender="male";
+console.log(mypost)
+
+delete mypost.views;
+
+console.log(mypost)

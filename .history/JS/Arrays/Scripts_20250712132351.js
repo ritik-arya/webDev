@@ -1,0 +1,20 @@
+// let Arr=[76,78,26,67,38,90,46];
+// console.log(Arr);
+// // Arr[5]="ritik";
+// // console.log(Arr)
+// // Arr[30]=80;
+// // console.log(Arr);
+// Arr.push(58);
+// let array=["Azamgarh","jaunpur","baliya","lucknow"]
+
+
+
+// let games=[["X",null,"O"],[null,"X",null],["O",null,"x"]]
+
+//Q1
+// let arr=[7,9,0,-2];
+// arr.splice(3);
+// console.log(arr);
+
+//Q2
+let arr=[7,9,0,-2];

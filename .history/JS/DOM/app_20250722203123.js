@@ -1,0 +1,48 @@
+// let smallImge=document.getElementsByClassName("oldImg");
+// for(let i=0; i<smallImge.length;i++)
+// {
+//     smallImge[i].src="assets/Spider man.jpeg"
+//     console.dir(`image change on ${i}`);
+// }
+
+
+
+// Another selector method 
+//like query selector
+
+
+// console.dir(document.querySelector("p"));
+// console.dir(document.querySelector("h1"));
+// console.dir(document.querySelector("a"));
+// console.dir(document.querySelectorAll("li"))
+
+// let para= document.querySelector("p")
+// console.dir(para.innerText);
+// console.dir(para.innerHTML);
+// console.dir(para.textContent);
+
+
+// let links=document.querySelectorAll(".box a");
+// console.dir(links)
+// for(  i of links){
+//     i.style.color="green";
+// }
+
+// for (let i=0; i<links.length; i++){
+//          links[i].style.color="green";
+// }
+
+
+// let para=document.createElement("p");
+// para.innertext="Hey i ma red"
+// document.querySelector("body").append(para);
+let para = document.createElement("p");
+para.innerText = "Hey I am red";
+
+let body=document.querySelector("body");
+body.append(para)
+para.classList.add("red");
+
+
+
+ler hea

@@ -1,0 +1,16 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.sidebar{
+    background-color: aqua;
+    width: 30cw;
+
+}
+.main-containt
+{
+    background-color: rgb(201, 104, 104);
+}
+.container{
+    display: flex;
+}

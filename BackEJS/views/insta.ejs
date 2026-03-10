@@ -1,0 +1,19 @@
+<%-include("includes/head.ejs")%>
+<body>
+    <h1>This is User Name @<%=data.name%></h1>
+    <button>Messages</button>
+    <button>Followers</button>
+    <hr>
+    <p>Followers: <%=data.followers%> &nbsp;&nbsp;&nbsp;&nbsp;following: <%=data.following%> </p>
+    <br>
+    <br>
+    <hr>
+    <%for (post of data.posts){%>
+          <img src="<%=post.image%>" alt="photo">
+           <p>Likes: <%=post.likes%> &nbsp;&nbsp;&nbsp;&nbsp;Comments: <%=post.comments%> </p>
+           <hr>
+   <% }%>
+
+<%-include("includes/footer.ejs")%>
+</body>
+</html>

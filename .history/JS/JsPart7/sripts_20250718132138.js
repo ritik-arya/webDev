@@ -1,0 +1,30 @@
+// let n=prompt("Enter the value for squere: ");
+//  const squere= (n)=> n*n;
+//  console.log(squere (n));
+
+
+// const id =setInterval( ()=> {
+//     console.log(" Hello Would!");
+// },2000)
+
+
+// setTimeout( ()=>{
+//     clearInterval(id);
+// },10000);
+
+
+
+//Assignment
+//Q1
+//   const arrayAvrage=(arr)=>{
+//     let total=0;
+//     for( let num of arr){
+//         total+=num;
+//     }
+//     return total/addEventListener.length;
+//   }
+//   let arr=[50,55,56,58,60,66];
+//   console.log(Math.floor(arrayAvrage(arr)));
+
+  //Q2
+

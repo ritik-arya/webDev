@@ -1,0 +1,34 @@
+// function myName(){
+//     console.log("Ritik");
+
+// }
+// myName();
+
+// function rolldies(){
+//     console.log(Math.floor(Math.random()*6)+1);
+// }
+// rolldies()
+// rolldies()
+// rolldies()
+
+
+// function mydetaild( name ,age,gender){
+//     console.log(`name is ${name} and ${age} gender ${gender}`);
+
+// }
+// mydetaild( "Ritik Arya",20,"male")
+
+
+
+
+// function Avg( a,b,c){
+//     console.log(`Average: ${(a+b+c)/3}`);
+
+// }
+// Avg(70,48,90)
+
+
+function table(n){
+    for( let i=0 ; i<10 i++)
+        
+}

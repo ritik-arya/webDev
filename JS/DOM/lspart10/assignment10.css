@@ -1,0 +1,14 @@
+#box{
+    height: 300px;
+    width: 200px;
+    border: 2px solid black;
+    display: flex;
+    margin: auto;
+    justify-content: center;
+    overflow: scroll;
+}
+
+.black{
+    background-color: black;
+    color:white;
+}

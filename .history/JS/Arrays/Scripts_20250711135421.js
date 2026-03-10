@@ -1,0 +1,4 @@
+let Arr=[76,78,26,67,38,90,46];
+console.log(Arr);
+Arr[5]="ritik";
+console.log

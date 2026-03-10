@@ -1,0 +1,54 @@
+// function myName(){
+//     console.log("Ritik");
+
+// }
+// myName();
+
+// function rolldies(){
+//     console.log(Math.floor(Math.random()*6)+1);
+// }
+// rolldies()
+// rolldies()
+// rolldies()
+
+
+// function mydetaild( name ,age,gender){
+//     console.log(`name is ${name} and ${age} gender ${gender}`);
+
+// }
+// mydetaild( "Ritik Arya",20,"male")
+
+
+
+
+// function Avg( a,b,c){
+//     console.log(`Average: ${(a+b+c)/3}`);
+
+// }
+// Avg(70,48,90)
+
+
+// function table(n){
+//     console.log(`table of :  ${n}`);
+//     for( let i=1 ; i<=10; i++)
+//     {
+//         let t=n*i;
+//        console.log(t);
+//     }
+// }
+// table(1)
+
+
+function outerside(){
+    // fuction scope
+    let r=46;
+    let y=75;
+    function inner(){
+        //function scope
+        console.log(r);
+
+    }
+    inner();
+    return r+
+}
+outerside();

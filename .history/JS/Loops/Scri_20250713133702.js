@@ -1,0 +1,21 @@
+// let a=5;
+// for(let i=0;i<=a;i++){
+//     console.log(i);
+// }
+
+let favoriteMovie="Spiderman";
+
+let guess=prompt("guess movie Name: ");
+
+while ((guess!=favoriteMovie) && (guess!="quite")){
+  
+    let guess=prompt("wrong movie! try again guess movie Name: ");
+
+}
+if(guess==favoriteMovie)
+{
+    console.log(" Congratulation !");
+}
+else{
+    console.log("quite")
+}

@@ -1,0 +1,16 @@
+// function myName(){
+//     console.log("Ritik");
+
+// }
+// myName();
+
+function rolldies(){
+    console.log(Math.floor(Math.random()*6)+1);
+}
+rolldies()
+rolldies()
+rolldies()
+rolldies()
+rolldies()
+rolldies()
+rolldies()

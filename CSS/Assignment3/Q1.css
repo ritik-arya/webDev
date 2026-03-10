@@ -1,0 +1,48 @@
+/* Q1 */
+#mainTopic{
+    color: blue;
+}
+/* Q2 */
+*{
+    text-align: center;
+}
+/* Q3 */
+h1,h3,h5{
+    font-family: "Georgia";
+}
+/* Q4 */
+.text{
+    background-color: cornflowerblue;
+    color: white;
+}
+/* Q5 */
+div button{
+    background-color: purple;
+    color: azure;
+}
+/* Q6 */
+button:hover{
+    background-color: yellow;
+    color:blue;
+}
+button:active{
+    background: #000;
+    color: white;
+}
+/* Q7 */
+p:nth-of-type(2n-1){
+   background-color: yellow;
+}
+/* Q8 */
+h1::first-letter{
+    color:red;
+
+}
+/* Q9 */
+input[type="checkbox"]:checked+label{
+    color: darkgreen;
+     font-weight: bold;
+}
+/* Q10 */
+
+    /* #mainContant>div.main>.main>h1 */

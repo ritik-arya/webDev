@@ -1,0 +1,18 @@
+// let n=prompt("Enter the value for squere: ");
+//  const squere= (n)=> n*n;
+//  console.log(squere (n));
+
+
+// const id =setInterval( ()=> {
+//     console.log(" Hello Would!");
+// },2000)
+
+
+// setTimeout( ()=>{
+//     clearInterval(id);
+// },10000);
+
+
+
+//Assignment
+  const Array

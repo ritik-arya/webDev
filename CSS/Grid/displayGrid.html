@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Display Grid</title>
+    <style>
+        #main{
+            height: 400px;
+            width: 500px;
+            background-color: lightblue;
+            display:grid;
+           
+            /* grid-template-rows: 100px 100px 100px 100px ;
+            grid-template-columns: auto auto; */
+            grid-template-rows: repeat(5,1fr);
+            grid-template-columns: repeat(3,1fr);
+            /* row-gap:10px;
+            column-gap: 10px; */
+            grid-gap: 10px;
+            /* justify-items:center ;
+            align-items: end; */
+            /* place-items: end; */
+            
+        }
+        .box{
+            height: 30px;
+            width: 50px;
+            background-color: yellow;
+            border: 2px solid black;
+            text-align: center;
+            /* grid-row: 2; */
+            
+        }
+        #b1{
+
+            grid-column-start: 1;
+            grid-column-end: 3;
+            /* grid-column: 1/span 2; */
+            /* grid-row: 3; */
+             /* justify-self: flex-end; */
+            /* align-self: flex-end;   */
+            /* place-self: center; */
+        }
+        
+    </style>
+</head>
+<body>
+    <div id="main">
+        <div class="box" id="b1">1</div>
+        <div class="box">2</div>
+        <div class="box">3</div>
+        <div class="box">4</div>
+        <div class="box">5</div>
+    </div>
+    <span style="background-color: aqua;"> ritik Arya</span>
+</body>
+</html>

@@ -1,0 +1,51 @@
+//trafic light system
+// let color="yellow";
+// if(color=="red"){
+//     console.log("Stop")
+// }
+// if(color=="green"){
+//     console.log("go")
+// }
+// if(color=="yellow"){
+//     console.log("ready")
+// }
+// let age=14;
+// if(age>=18){
+//     console.log("You are able to vote");
+
+// }
+// else{
+//     console.log("Not ablable to Vote")
+// }
+
+// Popcorn Price
+// let size="S";
+// if(size==="XL"){
+//     console.log("Price is Rs: 250");
+// }
+// else if(size==="L"){
+//     console.log("Price is Rs:150");
+// }
+// else if(size==="M"){
+//     console.log("Price is Rs:100");
+// }
+// else if(size==="S"){
+//     console.log("Price is Rs:50");
+// }
+
+
+// logical operator
+//AND
+// let string="hello";
+// if(string[0]=="a" &&(string.length)>=3){
+//     console.log("Good Strng");
+// }
+// else{
+//     console.log("bad Strng")
+// }
+let day=6;
+switch (day){
+    case 1:{
+        co
+    }
+}

@@ -1,0 +1,13 @@
+// let arr=[65,76,83,59,39,30,93,75,374,4,90];
+
+
+// arr.forEach(function(element) {
+//     console.log(element);
+    
+// });
+
+
+
+let array =[{
+    name:
+},{},{}]

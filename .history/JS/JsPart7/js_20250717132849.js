@@ -1,0 +1,6 @@
+// this keyword
+let myinfo={
+    name:"ritik",
+    roll:38,
+    cg
+}

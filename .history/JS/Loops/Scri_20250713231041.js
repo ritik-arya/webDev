@@ -1,0 +1,24 @@
+// let a=5;
+// for(let i=0;i<=a;i++){
+//     console.log(i);
+// }
+
+// let favoriteMovie = "avtar";
+
+// let guess = prompt("guess movie Name: ");
+
+// while ((guess != favoriteMovie) && (guess != "quite")) {
+
+//     guess = prompt("wrong movie! try again guess movie Name: ");
+
+// }
+// if (guess == favoriteMovie) {
+//     console.log(" Congratulation !");
+// }
+// else {
+//     console.log("quite");
+// }
+
+
+
+let student[]=[["ritik",67],["rocky",58],[""]]

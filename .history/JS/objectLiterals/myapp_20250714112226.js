@@ -1,0 +1,7 @@
+let mypost={
+          username:"@ritik__8684",
+          post:47,
+          comments:20,
+          repost:56,
+          view
+};

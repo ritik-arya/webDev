@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
+  <link rel="stylesheet" href="styles/style.css"/>
+  <title>Registration Form</title>
+</head>
+<body>   
+  <form action="/server">
+    <center><h1>Registration Form</h1></center>
+    <h3>Student Information</h3>
+    <label><input type="text" placeholder="First Name"\>
+    <input type="text" placeholder="Middle Name"/>
+    <input type="text" placeholder="Last Name"/>
+  </label>
+    
+    <br>
+    DOB:- <input type="Date" placeholder="Date of Birth"/>
+    <input type="number" placeholder="Srudent ID"/>
+    <h3>Address</h3><br>
+    <div>
+      <input type="text" placeholder="street Address"/>
+    </div>
+    <lable>
+    <input type="text" placeholder="city"/>
+    </lable>
+    <input type="text" placeholder=" State"/>
+    <input type=" State" placeholder=" country"/>
+    <input type="number" placeholder=" Zip code"/>
+  
+   
+    <h3>Contact Information</h3> 
+    <input type="email" placeholder="Email"/>
+    <input type="Number" placeholder="Mobile No:"/>
+    <h3>Gender</h3>
+    <input type="radio" placeholder="" name="f" id="male" value="male"/>
+    <label for="male">male</label>
+    <input type="radio" placeholder=""name="f" id="female" value="female"/>
+    <label for="female">female</label>
+    <input type="radio" placeholder="" name="f" id="other" value="other"/> 
+    <label for="other">other</label>
+    
+
+    <h3>Course</h3>
+    <input type="checkbox" placeholder="" name="b tech" id="b tech" /> 
+      <label for="b tech">B tech</label>
+    <input type="checkbox" placeholder="" name="b tech" id="Deploma"/>
+    <label for="Deploma">Deploma</label>
+    <br>
+    <div>
+      <label for="Pro"></label>
+      
+      <select name="profession" id="Pro" >
+        <option >Choose any option</option>
+        <option value="student" selected>Student</option>
+        <option value="devloper" >Developer</option>
+    </select>
+  </div>
+   <div >
+        <br>
+        <lable for="Valume">Manage Valume:</lable>
+        <input type="range" name="valume" id="valume" min="0" max="20" step="5" value="15"/>
+        
+    </div>
+    <br>
+    <textarea placeholder="Write your comment" rows="5" cols="100"></textarea>
+    <button>Submit</button>
+    <button type="Reset">Reset </button>
+    <!-- <input type="Submit"/> -->
+    <h5>This Registration form only for collage studends whose are already do Addmition </h5>
+  </form>
+</body>
+</html>

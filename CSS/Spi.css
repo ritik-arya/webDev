@@ -1,0 +1,19 @@
+h1{
+    text-align: center;
+    text-decoration:blue underline;
+    letter-spacing:2px ;
+    font-size: 15px;
+    
+}
+h3{
+    text-align: center;
+    text-decoration:maroon line-through;
+    line-height: ;
+}
+p{
+    text-align: justify;
+    font-weight:bolder;
+    line-height: 2;
+    letter-spacing:1px;
+    font-family: arial;
+}

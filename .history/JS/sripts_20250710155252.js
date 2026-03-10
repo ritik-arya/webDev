@@ -1,0 +1,15 @@
+//trafic light system
+// let color="yellow";
+// if(color=="red"){
+//     console.log("Stop")
+// }
+// if(color=="green"){
+//     console.log("go")
+// }
+// if(color=="yellow"){
+//     console.log("ready")
+// }
+let age=20;
+if(age>=18){
+    console.log()
+}

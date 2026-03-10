@@ -1,0 +1,22 @@
+body{
+    margin-left: 20px;
+}
+.chat{
+    background-color: rgba(179, 236, 255, 0.79);
+    display: inline-block;
+    border-radius: 20px;
+    padding: 10px;
+
+}
+.msg{
+    background-color:dodgerblue;
+    padding: 5px 15px;
+    border-radius: 20px;
+    color: white;
+}
+.edit ,.show{
+    font-weight: 600;
+    border-radius: 10px;
+    background-color: #c9c3c3;
+
+}

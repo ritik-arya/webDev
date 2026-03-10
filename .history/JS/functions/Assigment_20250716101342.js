@@ -1,0 +1,6 @@
+function largerNum(arr){
+    let larg=0;
+    for(i=0; i<arr.lenght; i++){
+        if(arr[i]>larg)
+    }
+}

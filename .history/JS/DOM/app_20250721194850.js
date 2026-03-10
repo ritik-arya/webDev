@@ -1,0 +1,6 @@
+let smallImge=document.getElementsByClassName("oldImg");
+for(let i=0; i<smallImge.length;i++)
+{
+    smallImge[i].src="assets/Spider man.jpeg"
+    console.dir(smallImge[i].src);
+}

@@ -1,0 +1,10 @@
+//Q1
+
+function pass(arr){
+    let Square=arr.map((ele)=>{
+        return ele*ele;
+    })
+    console.log(Square);
+
+    
+}

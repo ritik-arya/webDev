@@ -1,0 +1,53 @@
+// let arr=[65,76,83,59,39,30,93,75,374,4,90];
+
+
+// arr.forEach(function(element) {
+//     console.log(element);
+    
+// });
+
+
+
+// let array =[{
+//     name:"ritik",
+//     marks:96,
+// },{
+//     name:"Anuj",
+//     marks:84,
+// },{
+//     name:"Sasvat",
+//     marks:90,
+// }]
+// array.forEach(element => {
+//     console.log(element.marks);
+// });
+
+
+
+
+// map function try
+//      let len=0;
+//  let sum=arr.map( function(element){
+//     return element;
+//  })
+
+
+ 
+//  let Gpa= array.map( (element)=>{
+//     return element.marks/10;
+// })
+// console.log(Gpa);
+
+
+// let ans= arr.filter((ele)=>{
+//     return ele %2 === 0;
+//     // return ele>60 && ele<75;
+// })
+// console.log(ans)
+
+let ar=[4,6,8,10,12,14,1]
+// let res= ar .every((ele)=>{
+//     return ele%2==0;
+//   })
+ar.every((ele)=> (ele%2==0))
+con

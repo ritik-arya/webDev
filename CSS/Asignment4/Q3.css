@@ -1,0 +1,27 @@
+li{
+    color: blue;  
+    display:inline-block;
+
+}
+.contaner{
+    height: 100px;
+    border: 2px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column ;
+    flex-wrap:wrap ;
+    align-content: center;
+}
+.item{
+    flex-grow: 1;
+    height: 15px;
+    width: 15px;
+    background-color: blueviolet;
+    margin: 2px;
+    border: 1px solid black;
+    
+}
+.item1{
+    flex-grow: 2;
+}

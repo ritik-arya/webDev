@@ -1,0 +1,21 @@
+//Q1
+
+// function pass(arr){
+//     let Square=arr.map((ele)=>(ele*ele));
+//     console.log("Squere of element in array: ",Square);
+//     let sum=arr.reduce((sum,ele)=>(sum+ele));
+//      console.log(" Sum of element in Array: ",sum);
+//      return sum/(arr.length);
+
+// }
+
+// let array=[56,78,59,60,67,68,60]
+// console.log("Average: ",pass(array));
+
+
+//Q2
+
+function 
+let newArray=
+
+let Oldarray=[5,10,15,20,25,30,35];

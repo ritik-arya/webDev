@@ -1,0 +1,114 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,400;0,500;0,600;1,400&family=Roboto:ital,wght@0,100..900;1,100..900&family=Rubik:ital,wght@0,409;1,409&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.sidebar {
+    background-color: rgb(173, 172, 172);
+    width: 250px;
+    font-family: "Roboto Mono", monospace;
+    padding: 15px;
+    height: 100vh;
+
+}
+
+.sidebar nav {
+    padding: 45px;
+
+}
+
+.sidebar nav li {
+    list-style: none;
+    font-size: 21px;
+    padding: 25px ;
+    font-weight: 500;
+}
+.sidebar nav li a{
+    text-decoration: none;
+    color: black;
+    
+}
+
+.main-containt {
+    /* background-color: rgb(201, 104, 104); */
+    width:100%;
+
+}
+
+.container {
+    display: flex;
+}
+.box-info{
+    width: 70vw;
+    height: 50vh;
+    /* background-color: hotpink; */
+    margin: auto;
+    margin-top: 100px;
+    display: flex;
+    justify-content: space-around;
+
+}
+.image{ 
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.image img{
+     width:332px;
+    height: 330px;
+    /* border-radius: 50%; */
+}
+
+.info{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    /* align-items: ; */
+}
+.hello{
+font-size: 40px;
+font-weight: 300;
+padding: 5px 0;
+
+}
+.name{
+font-size: 25px;
+font-weight: 600;
+padding: 5px 0;
+font-family: "Roboto Mono", monospace;
+}
+.About{
+    font-size: 20px;
+    opacity: 0.9;
+    padding: 5px 0;
+    font-weight: 500;
+}
+.moreAbout{
+    font-size: 15px;
+    opacity: 0.7;
+    padding: 5px 0;
+}
+.font{
+ font-family: "Figtree", sans-serif;
+}
+.btn button{
+  margin-top: 20px;
+  font-size: 0.8rem;
+  margin-right: 0.7rem;
+ padding: 5px 8px;
+ border-radius: 50px;
+  background-color: rgb(40, 192, 230);
+  opacity: 0.9;font-family: "Figtree", sans-serif;
+  color: white;
+  font-weight: 600;
+}
+.btn button:hover{
+    background-color: white;
+    color:rgb(40, 192, 230);
+}

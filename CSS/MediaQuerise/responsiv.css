@@ -1,0 +1,43 @@
+.pet{
+    /* height: 400px;
+    
+    border: 3px solid black;
+    padding: 5px;
+    border-radius: 10px;
+       */
+  width: 500px;
+  border: 2px solid black;
+  border-radius: 25px;
+  padding: 10px;
+  margin: 10px;
+  /* box-shadow: 2px 2px 5px black; */
+  transition-duration: 1s;
+}
+img{
+    border-radius: 10px;
+    width:100%;
+    /* object-fit: cover; */
+}
+#card{
+    display: flex;
+    justify-content: space-evenly;
+}
+h2{
+    font-family:Georgia;
+}
+span{
+    color: chocolate;
+}
+h4{
+    text-align: right;
+    color: dodgerblue;
+}
+@media (max-width:375px) {
+
+    #card{
+        flex-wrap: wrap;
+    }
+}
+.pet:hover{
+    box-shadow: 3px 3px 15px black ;
+}

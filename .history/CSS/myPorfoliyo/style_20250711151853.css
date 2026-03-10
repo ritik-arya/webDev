@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap');
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.sidebar {
+    background-color: aqua;
+    width: 30vw;
+    font-family: "Roboto Mono", monospace;
+    padding: 22px;
+
+}
+
+.sidebar nav {
+    padding: 50pxpx;
+}
+
+.main-containt {
+    background-color: rgb(201, 104, 104);
+    width: 70vw;
+
+}
+
+.container {
+    display: flex;
+}

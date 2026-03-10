@@ -1,0 +1,31 @@
+// let smallImge=document.getElementsByClassName("oldImg");
+// for(let i=0; i<smallImge.length;i++)
+// {
+//     smallImge[i].src="assets/Spider man.jpeg"
+//     console.dir(`image change on ${i}`);
+// }
+
+
+
+// Another selector method 
+//like query selector
+
+
+// console.dir(document.querySelector("p"));
+// console.dir(document.querySelector("h1"));
+// console.dir(document.querySelector("a"));
+// console.dir(document.querySelectorAll("li"))
+
+// let para= document.querySelector("p")
+// console.dir(para.innerText);
+// console.dir(para.innerHTML);
+// console.dir(para.textContent);
+
+
+let links=document.querySelectorAll(".box a");
+console.dir(links)
+// for(  i of links){
+//     i.Style.color="green";
+// }
+
+for (let i)

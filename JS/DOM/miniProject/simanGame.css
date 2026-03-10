@@ -1,0 +1,46 @@
+body{
+    text-align: center;
+
+}
+.btn{
+    height: 200px;
+    width: 200px;
+    border: 10px solid rgb(0, 0, 0);
+    border-radius: 50px;
+    margin: 1.3rem;
+}
+.box-container{
+    display: flex;
+    justify-content: center;
+    margin-top: 25px;
+}
+
+.red{
+    background-color: #d95980;
+}
+.yellow{
+background-color: #f99b45;
+}
+.green{
+background-color:#36aac0;
+}
+.blue{
+background-color: #869ff9;
+}
+.flash{
+    background-color: #fff;
+}
+span{
+    text-align: end;
+    font-weight: 600;
+    font-size: 2rem;
+}
+.start-btn{
+    font-size: 25px;
+    padding: 5px 20px;
+    border-radius: 20px;
+   background-color: #6fdc68;
+}
+.start-btn:hover{
+     background-color:  #70dc68c4;
+}

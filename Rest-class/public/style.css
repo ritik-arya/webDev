@@ -1,0 +1,14 @@
+body {
+    margin: auto;
+}
+
+.post {
+
+    background-color: rgb(185, 170, 198);
+}
+.username{
+     font-style:italic;
+}
+.cont,h1{
+    color: brown;
+}
